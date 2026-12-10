@@ -1,16 +1,21 @@
-## Hi there 👋
+# Your Name
 
-<!--
-**ar-swapnilthorat/ar-swapnilthorat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobility and transport planner based in the UAE.
 
-Here are some ideas to get you started:
+I work on public transport networks, bus rapid transit and autonomous mobility.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+- Public transport network planning
+- Mass transit feasibility
+- Autonomous and electric mobility
+- Demand forecasting and data analysis
+
+## Projects
+Personal projects built on public data only.
+
+| Project | Question it answers | Tools |
+|---|---|---|
+| (coming soon) Transit Index | Transport and More | QGIS, OpenStreetMap |
+
+## Contact
+LinkedIn: www.linkedin.com/in/ar-swapnil-thorat | Email: ar.swapnilthorat@gmail.com
